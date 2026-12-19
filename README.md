@@ -1,4 +1,4 @@
-# Supply Chain Management & Financial Impact Analysis — SQL and Power BI
+# Financial Impact Analysis of Supply Chain — SQL and Power BI
 > ### Part 1 - SQL Analysis  
 > ### Part 2 - Power BI Dashboard
 
